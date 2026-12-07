@@ -1,15 +1,7 @@
 body { background:#E9DDB7; }
 h1,h2,h3 { font-family:"Akaya Kanadaka",cursive; }
 .papel-topo { background:url(img/header.png) bottom center / 1600px 200px repeat-x; }
-.papel-rodape {
-    background-color: #E9DDB7;
-    background-image: url("img/footer.png");
-    background-position: center top;
-    background-size: 1600px 100%;
-    background-repeat: repeat-x;
-    width: 100%;
-    flex-shrink: 0;
-}
+.papel-rodape { background:url(img/footer.png) top center / 1600px 200px repeat-x, linear-gradient(transparent 190px,#ECE4D4 190px); }
 .limao-granulado { background-color:#D8ED62; }
 .barra { height:8px; background:#8f7f86; border-radius:9px; overflow:hidden; }
 .barra > span { display:block; height:100%; border-radius:9px; background:linear-gradient(90deg,#4F2575,#9B4FD0); }
